@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/header.svg" alt="Vihanga Abishek — Software and App Developer" width="100%" />
+</p>
+
 # 💫 About Me:
 ## 👨‍💻 About Me<br><br>I'm a Softwear And App Developer from Sri Lanka 🇱🇰, focused on building modern, innovative, and user-friendly digital experiences.<br><br>I enjoy transforming creative ideas into functional applications, combining powerful technology with minimal, premium UI/UX designs.<br><br>- 🚀 Creator of Akshara, Dropix, Sonaro & NŌVA.<br>- 📱 Passionate about Android development and modern UI/UX.<br>- 💻 Exploring Kotlin, Jetpack Compose, Firebase & Web Development.<br>- 🎨 Interested in Material Design and Liquid Glass interfaces.<br>- 🌱 Constantly learning, experimenting, and improving.<br>- 🌍 Building technology that makes everyday life easier.<br><br>**My vision is to turn imagination into innovation, one line of code at a time.**
 
